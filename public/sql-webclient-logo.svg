@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-labelledby="title desc">
+  <title id="title">sql-webclient Logo</title>
+  <desc id="desc">A minimal logo combining a browser window and a database cylinder with the wordmark 'sql-webclient'</desc>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <style>
+      :root { --ink: #0F172A; --muted:#64748B; }
+      @media (prefers-color-scheme: dark) {
+        :root { --ink:#E5E7EB; --muted:#94A3B8; }
+      }
+      .wordmark { font: 700 40px/1.1 ui-sans-serif, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji","Segoe UI Emoji"; fill: var(--ink); letter-spacing: 0.5px;}
+      .tag { font: 500 14px/1.2 ui-sans-serif, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial; fill: var(--muted); letter-spacing: 2px; text-transform: uppercase; }
+      .icon-stroke { stroke: url(#g1); stroke-width: 3; }
+      .icon-fill { fill: url(#g2); }
+      .dots { fill: var(--muted); }
+    </style>
+  </defs>
+
+  <!-- Icon: Browser window + database -->
+  <g transform="translate(30,25)">
+    <!-- Browser frame -->
+    <rect x="0" y="0" rx="14" ry="14" width="200" height="150" fill="none" class="icon-stroke"/>
+    <!-- Browser top bar -->
+    <path d="M0 32 H200" class="icon-stroke" fill="none"/>
+    <!-- Window dots -->
+    <circle class="dots" cx="18" cy="16" r="5"/>
+    <circle class="dots" cx="38" cy="16" r="5"/>
+    <circle class="dots" cx="58" cy="16" r="5"/>
+    <!-- Database cylinder -->
+    <g transform="translate(100,95)">
+      <!-- top ellipse -->
+      <ellipse cx="0" cy="-42" rx="40" ry="14" class="icon-stroke" fill="white" opacity="0.85"/>
+      <!-- body -->
+      <rect x="-40" y="-42" width="80" height="84" class="icon-stroke" fill="none"/>
+      <!-- middle ellipse -->
+      <ellipse cx="0" cy="0" rx="40" ry="14" class="icon-stroke icon-fill"/>
+      <!-- bottom ellipse -->
+      <ellipse cx="0" cy="42" rx="40" ry="14" class="icon-stroke" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(260,90)">
+    <text class="wordmark">sql-webclient</text>
+    <text class="tag" y="36">DATABASE OPS · CHECK · QUERY · SAVE</text>
+  </g>
+</svg>
